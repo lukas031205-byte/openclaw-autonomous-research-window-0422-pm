@@ -160,7 +160,7 @@ External validity is inherently limited by compute constraints (no GPU validatio
 
 **Hybrid Forcing** (arXiv 2604.10103) explicitly addresses VAE-mediated streaming consistency challenges in video generation, identifying the same class of problems that CNLSA characterizes — providing evidence that the field recognizes VAE-induced drift as a systemic issue warranting dedicated solutions.²
 
-**Re2Pix** (arXiv 2604.11707) proposes semantic-guided pixel generation but its code has not been released as of this submission — we cannot independently verify its claims.³
+**Re2Pix** (arXiv 2604.11707) proposes semantic-guided pixel generation using a similar encode-then-semantic-guidance strategy — code was not released at submission, preventing independent verification.³
 
 The convergent observations from SVG and Hybrid Forcing, alongside the falsifiable architectural pattern (ViT-B more vulnerable than ViT-S), constitute a non-trivial external validity case despite the absence of GPU-enabled video validation.
 
